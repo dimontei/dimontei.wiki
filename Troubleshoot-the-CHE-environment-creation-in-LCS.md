@@ -4,13 +4,12 @@ If your environment is on status below, no details are shown in the LCS page, to
 
 ![image](https://github.com/dimontei/dimontei/assets/62382311/7feedb55-3f53-47aa-bc29-46f686df5bdd)
 
-Navigate to your Azure Portal:
-Under you Subscription select Resource group:
+Navigate to your Azure Portal and under your Subscription, select the resource group option:
 
 ![image](https://github.com/dimontei/dimontei/assets/62382311/d0ba660d-e767-455b-9acb-804bdbfe17cf)
 
 
-Then select the Environemnt Name:
+Then select the same resource group of your Environemnt Name in LCS (for each environemnt will be created a resource group in Azure with same name=:
 
 ![image](https://github.com/dimontei/dimontei/assets/62382311/91721431-8664-4b80-86b0-be28e1661d13)
 
