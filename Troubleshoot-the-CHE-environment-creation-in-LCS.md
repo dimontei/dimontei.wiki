@@ -1,6 +1,6 @@
 # How to get more details about errors during the the creation of Cloud Hosted environemnt (CHE) from Lifecycle Services (LCS)?
 
-If you environment is on status below, no details are shown in the LCS page, to get more details you will need to access to you Azure portal subscription.
+If your environment is on status below, no details are shown in the LCS page, to get more details you will need to access to you Azure portal subscription.
 
 ![image](https://github.com/dimontei/dimontei/assets/62382311/7feedb55-3f53-47aa-bc29-46f686df5bdd)
 
