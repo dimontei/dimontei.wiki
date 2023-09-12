@@ -18,7 +18,7 @@ There you can find the Deployments field:
 
 ![image](https://github.com/dimontei/dimontei/assets/62382311/715f18ff-e924-4842-95a0-025d2ecc5373)
 
-you can check the Error details:
+And you can check the Error details:
 
 ![image](https://github.com/dimontei/dimontei/assets/62382311/fc198930-5b4d-4d57-bf81-a997d73d200d)
 
