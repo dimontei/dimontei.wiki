@@ -9,7 +9,7 @@ Navigate to your Azure Portal and under your Subscription, select the resource g
 ![image](https://github.com/dimontei/dimontei/assets/62382311/d0ba660d-e767-455b-9acb-804bdbfe17cf)
 
 
-Then select the same resource group of your Environemnt Name in LCS (for each environemnt will be created a resource group in Azure with same name=:
+Then select the same resource group of your Environemnt Name in LCS (for each environemnt will be created a resource group in Azure with same name):
 
 ![image](https://github.com/dimontei/dimontei/assets/62382311/91721431-8664-4b80-86b0-be28e1661d13)
 
